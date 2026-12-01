@@ -1,0 +1,4 @@
+Algorithm,n_clusters,n_noise_points,Silhouette Score (higher better),Davies-Bouldin Index (lower better),Calinski-Harabasz Index (higher better),Note
+KMeans,2.0,0.0,0.6285,1.0356,177.1022,
+DBSCAN,,,,,,Fewer than 2 clusters found — adjust parameters
+AHC,2.0,0.0,0.5977,1.0609,174.251,
